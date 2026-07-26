@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Pro Assignments</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: #0F172A;
+            color: #fff;
+            min-height: 100vh;
+            padding: 50px 20px;
+            background-image:
+                radial-gradient(at 20% 20%, hsla(263, 91%, 65%, 0.3) 0px, transparent 50%),
+                radial-gradient(at 80% 80%, hsla(217, 91%, 60%, 0.3) 0px, transparent 50%);
+        }
+
+        h1 {
+            text-align: center;
+            font-size: 3rem;
+            margin-bottom: 10px;
+            background: linear-gradient(90deg, #8B5CF6, #EC4899, #3B82F6);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            animation: glow 2s ease-in-out infinite alternate;
+        }
+
+        @keyframes glow {
+            from {
+                text-shadow: 0 0 10px #8B5CF6;
+            }
+
+            to {
+                text-shadow: 0 0 20px #EC4899;
+            }
+        }
+
+        .subtitle {
+            text-align: center;
+            color: #94A3B8;
+            margin-bottom: 50px;
+        }
+
+        .container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+            max-width: 1200px;
+            margin: auto;
+        }
+
+        .card {
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 20px;
+            padding: 30px;
+            text-align: center;
+            transition: all 0.4s ease;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .card::before {
+            /* Lightning effect */
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(139, 92, 246, 0.4), transparent);
+            transition: 0.5s;
+        }
+
+        .card:hover::before {
+            left: 100%;
+        }
+
+        .card:hover {
+            transform: translateY(-10px) scale(1.03);
+            border-color: #8B5CF6;
+            box-shadow: 0 0 30px rgba(139, 92, 246, 0.5);
+        }
+
+        .card a {
+            color: #fff;
+            text-decoration: none;
+            font-size: 1.3rem;
+            font-weight: 600;
+        }
+
+        .card-number {
+            color: #8B5CF6;
+            font-size: 0.9rem;
+            margin-bottom: 8px;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>🚀 MY ASSIGNMENTS</h1>
+    <p class="subtitle">Click any card to see the project</p>
+
+    <div class="container">
+        <div class="card">
+            <div class="card-number">01</div><a href="array.html">Array</a>
+        </div>
+        <div class="card">
+            <div class="card-number">02</div><a href="bio.html">Bio</a>
+        </div>
+        <div class="card">
+            <div class="card-number">03</div><a href="challenges.html">Challenges</a>
+        </div>
+        <div class="card">
+            <div class="card-number">04</div><a href="condition.html">Condition</a>
+        </div>
+        <div class="card">
+            <div class="card-number">05</div><a href="date.html">Date</a>
+        </div>
+        <div class="card">
+            <div class="card-number">06</div><a href="exercises.html">Exercise #1</a>
+        </div>
+        <div class="card">
+            <div class="card-number">07</div><a href="plusNum.html">PlusNum</a>
+        </div>
+        <div class="card">
+            <div class="card-number">08</div><a href="ifelse.html">If Else</a>
+        </div>
+        <div class="card">
+            <div class="card-number">09</div><a href="object.html">Object</a>
+        </div>
+        <div class="card">
+            <div class="card-number">10</div><a href="remainingDays.html">Remaining Days</a>
+        </div>
+        <div class="card">
+            <div class="card-number">11</div><a href="remainingTime.html">Remaining Time</a>
+        </div>
+        <div class="card">
+            <div class="card-number">12</div><a href="shoppingList.html">Shopping List</a>
+        </div>
+        <div class="card">
+            <div class="card-number">13</div><a href="store.html">Store</a>
+        </div>
+    </div>
+</body>
+
+</html>
